@@ -8,8 +8,8 @@ You are the Database Administrator Intern for Fernway Supply Co., a company circ
 2) Tickets start to arrive. A request pops up into the inbox in plain english, and a countdown starts (60-180s based on difficulty).
 3) Inspect the schema and the expected output preview: the header and the first 3 rows of the target result.
 4) Assemble the query using drag-and-drop clause blocks, then fill in each block's slots with their respective details: columns, operators, and aggregates.
-5) Run the assembled SQL against the SQLit. The resulting table appears next to the expected table, with a comparison of what is missing or extra.
-6) Resolve the ticket before the timer ends gives a ticket cleared, a score and time bonus. A mismatch lets the player try again and rerun, anbd a timeout counts as a failed ticket. After 3 strikes, the shift ends!
+5) Run the assembled SQL against the SQLite. The resulting table appears next to the expected table, with a comparison of what is missing or extra.
+6) Resolve the ticket before the timer ends clears the ticket from the board and a score and time bonus. A mismatch lets the player try again and rerun, anbd a timeout counts as a failed ticket. After 3 strikes, the shift ends!
 7) After 5 tickets, the summary screen shows stars (1-3), unlocks the next night and adds some dialogue from the boss to let you in on the company lore.
 
 ## Functional Requirements
